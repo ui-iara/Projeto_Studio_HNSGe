@@ -1,0 +1,11 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "name": "Banco HNSGstudio",
+      "database": "banco.db"
+    }
+  ],
+  "sqltools.useNodeRuntime": true
+}
